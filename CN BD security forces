@@ -1,0 +1,1158 @@
+<!DOCTYPE html>
+<html lang="bn" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CN Bangladesh Force | সিএন বাংলাদেশ ফোর্স — নিরাপত্তা, শৃঙ্খলা ও আস্থার প্রতীক</title>
+    <meta name="description" content="CN Bangladesh Force (সিএন বাংলাদেশ ফোর্স) - বাংলাদেশের শীর্ষস্থানীয় ইন্ডাস্ট্রিয়াল, পোর্ট ও কন্টেইনার ডিপো, কর্পোরেট এবং ভিআইপি সিকিউরিটি সার্ভিস প্রদানকারী প্রতিষ্ঠান।">
+    
+    <!-- Google Fonts: Hind Siliguri for crisp Bengali & Inter for modern English -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['"Hind Siliguri"', '"Inter"', 'sans-serif'],
+                        eng: ['"Inter"', 'sans-serif'],
+                    },
+                    colors: {
+                        navy: {
+                            950: '#060b14',
+                            900: '#0a1120',
+                            800: '#111c33',
+                            700: '#1a2947',
+                        },
+                        gold: {
+                            400: '#fbbf24',
+                            500: '#f59e0b',
+                            600: '#d97706',
+                        },
+                        bdgreen: '#006a4e',
+                        bdred: '#f42a41'
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        body {
+            background-color: #060b14;
+            color: #f8fafc;
+            overflow-x: hidden;
+        }
+        /* Subtle tactical grid background pattern */
+        .tactical-bg {
+            background-image: 
+                radial-gradient(circle at 20% 30%, rgba(245, 158, 11, 0.08) 0%, transparent 45%),
+                radial-gradient(circle at 80% 70%, rgba(0, 106, 78, 0.12) 0%, transparent 45%),
+                linear-gradient(rgba(255, 255, 255, 0.025) 1px, transparent 1px),
+                linear-gradient(90deg, rgba(255, 255, 255, 0.025) 1px, transparent 1px);
+            background-size: 100% 100%, 100% 100%, 40px 40px, 40px 40px;
+        }
+        .gold-glow {
+            box-shadow: 0 0 25px rgba(245, 158, 11, 0.25);
+        }
+        .card-hover {
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        .card-hover:hover {
+            transform: translateY(-6px);
+            border-color: rgba(245, 158, 11, 0.5);
+            box-shadow: 0 12px 30px -10px rgba(245, 158, 11, 0.2);
+        }
+        /* Print styles for Application Slip */
+        @media print {
+            body * {
+                visibility: hidden;
+            }
+            #printable-slip, #printable-slip * {
+                visibility: visible;
+            }
+            #printable-slip {
+                position: absolute;
+                left: 0;
+                top: 0;
+                width: 100%;
+                background: white !important;
+                color: black !important;
+                border: 2px solid #000 !important;
+            }
+            .no-print {
+                display: none !important;
+            }
+        }
+    </style>
+</head>
+<body class="antialiased selection:bg-gold-500 selection:text-navy-950">
+
+    <!-- Top Emergency & Hotline Bar -->
+    <div class="bg-navy-900 border-b border-slate-800/80 text-xs sm:text-sm py-2 px-4">
+        <div class="max-w-7xl mx-auto flex flex-wrap justify-between items-center gap-2">
+            <div class="flex items-center gap-4 text-slate-300">
+                <span class="flex items-center gap-1.5">
+                    <span class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span>
+                    <span>২৪/৭ সেন্ট্রাল কন্ট্রোল রুম সক্রিয়</span>
+                </span>
+                <span class="hidden md:inline text-slate-600">|</span>
+                <span class="hidden md:flex items-center gap-1.5 text-slate-400">
+                    <i class="fa-solid fa-location-dot text-gold-500"></i> চট্টগ্রাম ও ঢাকা জোনাল অফিস
+                </span>
+            </div>
+            <div class="flex items-center gap-4">
+                <a href="tel:+8801700000000" class="text-gold-400 hover:text-gold-300 font-semibold flex items-center gap-1.5 transition">
+                    <i class="fa-solid fa-phone-volume"></i>
+                    <span class="font-eng">+880 1700-000000</span>
+                </a>
+                <button onclick="openApplyModal('সিকিউরিটি গার্ড')" class="bg-bdred/90 hover:bg-bdred text-white px-2.5 py-0.5 rounded text-xs font-semibold transition">
+                    চলমান নিয়োগ
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Sticky Navigation Bar -->
+    <header class="sticky top-0 z-40 bg-navy-950/90 backdrop-blur-md border-b border-slate-800/80">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <!-- Brand Logo with Custom Tactical SVG Emblem -->
+                <a href="#home" class="flex items-center gap-3 group">
+                    <div class="relative w-12 h-12 flex items-center justify-center">
+                        <svg viewBox="0 0 100 100" class="w-full h-full drop-shadow-lg transition-transform duration-300 group-hover:scale-105">
+                            <!-- Outer Shield -->
+                            <path d="M50 4 L90 20 V52 C90 76 72 91 50 97 C28 91 10 76 10 52 V20 L50 4 Z" fill="#0a1120" stroke="#f59e0b" stroke-width="4"/>
+                            <!-- Inner Tactical Accent -->
+                            <path d="M50 12 L82 25 V51 C82 70 67 83 50 89 C33 83 18 70 18 51 V25 L50 12 Z" fill="#111c33" stroke="#006a4e" stroke-width="2"/>
+                            <!-- Top Stars -->
+                            <circle cx="50" cy="23" r="3" fill="#f42a41"/>
+                            <circle cx="38" cy="26" r="2" fill="#fbbf24"/>
+                            <circle cx="62" cy="26" r="2" fill="#fbbf24"/>
+                            <!-- CN Monogram -->
+                            <text x="50" y="57" text-anchor="middle" fill="#fbbf24" font-family="Inter, sans-serif" font-weight="800" font-size="26" letter-spacing="1">CN</text>
+                            <!-- Bottom Ribbon Text -->
+                            <text x="50" y="73" text-anchor="middle" fill="#ffffff" font-family="Inter, sans-serif" font-weight="700" font-size="9" letter-spacing="2">FORCE</text>
+                        </svg>
+                    </div>
+                    <div>
+                        <span class="block font-eng font-extrabold text-lg sm:text-xl tracking-wider text-white leading-none">
+                            CN BANGLADESH <span class="text-gold-500">FORCE</span>
+                        </span>
+                        <span class="block text-xs sm:text-sm text-slate-400 font-medium mt-0.5">
+                            সিএন বাংলাদেশ ফোর্স
+                        </span>
+                    </div>
+                </a>
+
+                <!-- Desktop Navigation Links -->
+                <nav class="hidden lg:flex items-center gap-7 text-base font-medium text-slate-300">
+                    <a href="#home" class="hover:text-gold-400 transition">হোম</a>
+                    <a href="#about" class="hover:text-gold-400 transition">আমাদের সম্পর্কে</a>
+                    <a href="#services" class="hover:text-gold-400 transition">সেবাসমূহ</a>
+                    <a href="#recruitment" class="hover:text-gold-400 transition flex items-center gap-1.5">
+                        নিয়োগ বিজ্ঞপ্তি
+                        <span class="px-1.5 py-0.5 text-[10px] font-bold bg-gold-500 text-navy-950 rounded-full">নতুন</span>
+                    </a>
+                    <a href="#standards" class="hover:text-gold-400 transition">ইউনিফর্ম ও মানদণ্ড</a>
+                    <a href="#contact" class="hover:text-gold-400 transition">যোগাযোগ</a>
+                </nav>
+
+                <!-- CTA Button & Mobile Menu Trigger -->
+                <div class="flex items-center gap-3">
+                    <button onclick="openApplyModal('সিকিউরিটি গার্ড')" class="hidden sm:inline-flex items-center gap-2 bg-gradient-to-r from-gold-500 to-gold-600 hover:from-gold-400 hover:to-gold-500 text-navy-950 font-bold px-4 py-2.5 rounded-lg shadow-lg transition transform active:scale-95">
+                        <i class="fa-solid fa-user-shield"></i>
+                        <span>নিয়োগ আবেদন</span>
+                    </button>
+                    <button id="mobile-menu-btn" aria-label="মেনু খুলুন" class="lg:hidden p-2.5 rounded-lg bg-navy-800 border border-slate-700 text-slate-200 hover:text-gold-400">
+                        <i class="fa-solid fa-bars text-xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Dropdown Navigation -->
+        <div id="mobile-menu" class="hidden lg:hidden bg-navy-900 border-b border-slate-800 px-4 pt-3 pb-6 space-y-2">
+            <a href="#home" class="mobile-link block px-3 py-2.5 rounded-lg text-slate-200 hover:bg-navy-800 hover:text-gold-400 font-medium">হোম</a>
+            <a href="#about" class="mobile-link block px-3 py-2.5 rounded-lg text-slate-200 hover:bg-navy-800 hover:text-gold-400 font-medium">আমাদের সম্পর্কে</a>
+            <a href="#services" class="mobile-link block px-3 py-2.5 rounded-lg text-slate-200 hover:bg-navy-800 hover:text-gold-400 font-medium">আমাদের সেবাসমূহ</a>
+            <a href="#recruitment" class="mobile-link block px-3 py-2.5 rounded-lg text-slate-200 hover:bg-navy-800 hover:text-gold-400 font-medium">নিয়োগ বিজ্ঞপ্তি (চাকরি)</a>
+            <a href="#standards" class="mobile-link block px-3 py-2.5 rounded-lg text-slate-200 hover:bg-navy-800 hover:text-gold-400 font-medium">ইউনিফর্ম ও শৃঙ্খলা</a>
+            <a href="#contact" class="mobile-link block px-3 py-2.5 rounded-lg text-slate-200 hover:bg-navy-800 hover:text-gold-400 font-medium">যোগাযোগ ও কোটেশন</a>
+            <div class="pt-3 grid grid-cols-2 gap-2">
+                <button onclick="openApplyModal('সিকিউরিটি গার্ড')" class="w-full bg-gold-500 text-navy-950 font-bold py-2.5 rounded-lg text-center">
+                    অনলাইন আবেদন
+                </button>
+                <a href="tel:+8801700000000" class="w-full bg-navy-800 border border-slate-700 text-white font-semibold py-2.5 rounded-lg text-center">
+                    জরুরি কল
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- 1. HERO SECTION -->
+    <section id="home" class="relative tactical-bg pt-14 pb-20 lg:pt-24 lg:pb-28 border-b border-slate-800/80 overflow-hidden">
+        <!-- Decorative Top Bangladesh Flag Accent Line -->
+        <div class="absolute top-0 left-0 right-0 h-1 bg-gradient-to-r from-bdgreen via-bdred to-gold-500"></div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="grid lg:grid-cols-12 gap-12 items-center">
+                <!-- Left Content -->
+                <div class="lg:col-span-7 space-y-6 text-center lg:text-left">
+                    <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-navy-800/90 border border-gold-500/30 text-gold-400 text-sm font-medium">
+                        <i class="fa-solid fa-shield-halved"></i>
+                        <span>সরকারি নীতিমালা অনুসরণে পরিচালিত প্রফেশনাল সিকিউরিটি ফোর্স</span>
+                    </div>
+
+                    <h1 class="text-3xl sm:text-5xl lg:text-6xl font-bold text-white leading-tight">
+                        <span class="font-eng text-gold-400 block sm:inline">CN Bangladesh Force</span> — নিরাপত্তা, শৃঙ্খলা ও আস্থার প্রতীক
+                    </h1>
+
+                    <p class="text-slate-300 text-base sm:text-lg leading-relaxed max-w-2xl mx-auto lg:mx-0">
+                        ইন্ডাস্ট্রিয়াল ফ্যাক্টরি, কন্টেইনার ডিপো ও পোর্ট এলাকা, কর্পোরেট অফিস, ব্যাংক এবং ভিআইপি প্রোটেকশনে আমরা প্রদান করি উচ্চতর প্রশিক্ষণপ্রাপ্ত, সুশৃঙ্খল ও বিশ্বস্ত নিরাপত্তা প্রহরী এবং আধুনিক ডিজিটাল মনিটরিং সেবা।
+                    </p>
+
+                    <!-- Primary Action Buttons -->
+                    <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4 pt-2">
+                        <a href="#contact" class="w-full sm:w-auto px-7 py-3.5 rounded-xl bg-gradient-to-r from-gold-500 to-gold-600 hover:from-gold-400 hover:to-gold-500 text-navy-950 font-bold text-base shadow-lg gold-glow transition flex items-center justify-center gap-2">
+                            <i class="fa-solid fa-file-signature"></i>
+                            <span>সিকিউরিটি সার্ভিস নিন</span>
+                        </a>
+                        <a href="#recruitment" class="w-full sm:w-auto px-7 py-3.5 rounded-xl bg-navy-800 hover:bg-navy-700 border border-slate-700 hover:border-gold-500/50 text-white font-semibold text-base transition flex items-center justify-center gap-2">
+                            <i class="fa-solid fa-briefcase text-gold-400"></i>
+                            <span>নিয়োগ বিজ্ঞপ্তি দেখুন</span>
+                        </a>
+                    </div>
+
+                    <!-- Quick Stats Counter -->
+                    <div class="grid grid-cols-3 gap-4 pt-8 border-t border-slate-800/80 max-w-xl mx-auto lg:mx-0">
+                        <div>
+                            <div class="font-eng text-2xl sm:text-3xl font-extrabold text-gold-400">
+                                <span class="counter" data-target="1250">0</span>+
+                            </div>
+                            <div class="text-xs sm:text-sm text-slate-400 mt-1">প্রশিক্ষিত ফোর্স সদস্য</div>
+                        </div>
+                        <div>
+                            <div class="font-eng text-2xl sm:text-3xl font-extrabold text-white">
+                                <span class="counter" data-target="85">0</span>+
+                            </div>
+                            <div class="text-xs sm:text-sm text-slate-400 mt-1">কর্পোরেট ও ইন্ডাস্ট্রি ক্লায়েন্ট</div>
+                        </div>
+                        <div>
+                            <div class="font-eng text-2xl sm:text-3xl font-extrabold text-emerald-400">
+                                24/7
+                            </div>
+                            <div class="text-xs sm:text-sm text-slate-400 mt-1">কুইক রেসপন্স ও কন্ট্রোল</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Tactical Command Card -->
+                <div class="lg:col-span-5">
+                    <div class="relative bg-navy-900/90 border border-slate-700/80 rounded-2xl p-6 sm:p-8 shadow-2xl">
+                        <!-- Top Status Header -->
+                        <div class="flex items-center justify-between pb-5 border-b border-slate-800">
+                            <div class="flex items-center gap-3">
+                                <div class="w-11 h-11 rounded-xl bg-gold-500/10 border border-gold-500/30 flex items-center justify-center text-gold-400 text-xl">
+                                    <i class="fa-solid fa-tower-broadcast"></i>
+                                </div>
+                                <div>
+                                    <h3 class="font-bold text-white text-lg">অপারেশনাল কমান্ড সেন্টার</h3>
+                                    <p class="text-xs text-slate-400 font-eng">RAPID DEPLOYMENT & MONITORING</p>
+                                </div>
+                            </div>
+                            <span class="px-2.5 py-1 rounded-md bg-emerald-500/10 border border-emerald-500/30 text-emerald-400 text-xs font-semibold">
+                                ACTIVE
+                            </span>
+                        </div>
+
+                        <!-- Key Highlights List -->
+                        <div class="space-y-4 my-6">
+                            <div class="flex items-start gap-3.5 p-3.5 rounded-xl bg-navy-950/70 border border-slate-800/80">
+                                <i class="fa-solid fa-circle-check text-gold-400 mt-1"></i>
+                                <div>
+                                    <h4 class="font-semibold text-white text-sm sm:text-base">পুলিশ ভেরিফাইড ও বাছাইকৃত জনবল</h4>
+                                    <p class="text-xs sm:text-sm text-slate-400 mt-0.5">প্রতিটি সদস্যের এনআইডি, স্থায়ী ঠিকানা ও ব্যাকগ্রাউন্ড শতভাগ যাচাইকৃত।</p>
+                                </div>
+                            </div>
+
+                            <div class="flex items-start gap-3.5 p-3.5 rounded-xl bg-navy-950/70 border border-slate-800/80">
+                                <i class="fa-solid fa-circle-check text-gold-400 mt-1"></i>
+                                <div>
+                                    <h4 class="font-semibold text-white text-sm sm:text-base">ফায়ার ফাইটিং ও জরুরি রেসকিউ ট্রেনিং</h4>
+                                    <p class="text-xs sm:text-sm text-slate-400 mt-0.5">অগ্নিনির্বাপণ, প্রাথমিক চিকিৎসা ও ক্রাইসিস ম্যানেজমেন্টে বিশেষ প্রশিক্ষণ।</p>
+                                </div>
+                            </div>
+
+                            <div class="flex items-start gap-3.5 p-3.5 rounded-xl bg-navy-950/70 border border-slate-800/80">
+                                <i class="fa-solid fa-circle-check text-gold-400 mt-1"></i>
+                                <div>
+                                    <h4 class="font-semibold text-white text-sm sm:text-base">পোর্ট, ডিপো ও ফ্যাক্টরি স্পেশালাইজেশন</h4>
+                                    <p class="text-xs sm:text-sm text-slate-400 mt-0.5">চট্টগ্রাম বন্দর সংলগ্ন কন্টেইনার ডিপো, ইপিজেড ও ভারী শিল্প কারখানায় অভিজ্ঞ।</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Bottom Quick Action -->
+                        <div class="pt-2">
+                            <button onclick="openApplyModal('সিকিউরিটি সুপারভাইজার')" class="w-full py-3 px-4 rounded-xl bg-navy-800 hover:bg-navy-700 border border-gold-500/40 text-gold-400 font-semibold text-sm sm:text-base transition flex items-center justify-center justify-between">
+                                <span>ফোর্সে যোগ দিতে চান? অনলাইনে আবেদন করুন</span>
+                                <i class="fa-solid fa-arrow-right"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 2. ABOUT US SECTION -->
+    <section id="about" class="py-20 bg-navy-950 border-b border-slate-800/80">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-14">
+                <span class="text-gold-400 font-eng font-bold tracking-widest text-xs uppercase">ABOUT CN BANGLADESH FORCE</span>
+                <h2 class="text-3xl sm:text-4xl font-bold text-white mt-2">আমাদের সম্পর্কে ও মূলনীতি</h2>
+                <div class="w-20 h-1 bg-gold-500 mx-auto mt-4 rounded-full"></div>
+                <p class="text-slate-400 mt-4 text-base sm:text-lg">
+                    আধুনিক নিরাপত্তা ব্যবস্থাপনা, কঠোর সামরিক শৃঙ্খলা এবং প্রযুক্তির সমন্বয়ে CN Bangladesh Force আপনার প্রতিষ্ঠান ও সম্পদের সর্বোচ্চ সুরক্ষা নিশ্চিত করে।
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Mission -->
+                <div class="bg-navy-900 border border-slate-800 rounded-2xl p-7 card-hover">
+                    <div class="w-12 h-12 rounded-xl bg-gold-500/10 border border-gold-500/30 flex items-center justify-center text-gold-400 text-xl mb-5">
+                        <i class="fa-solid fa-bullseye"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-3">আমাদের লক্ষ্য (Mission)</h3>
+                    <p class="text-slate-400 leading-relaxed text-sm sm:text-base">
+                        বাংলাদেশের শিল্প, বাণিজ্য, বন্দর ও কর্পোরেট সেক্টরে আন্তর্জাতিক মানের নির্ভরযোগ্য নিরাপত্তা সেবা প্রদান করা, যাতে প্রতিটি প্রতিষ্ঠান নির্বিঘ্নে তাদের ব্যবসায়িক কার্যক্রম পরিচালনা করতে পারে।
+                    </p>
+                </div>
+
+                <!-- Vision -->
+                <div class="bg-navy-900 border border-slate-800 rounded-2xl p-7 card-hover">
+                    <div class="w-12 h-12 rounded-xl bg-emerald-500/10 border border-emerald-500/30 flex items-center justify-center text-emerald-400 text-xl mb-5">
+                        <i class="fa-solid fa-eye"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-3">আমাদের ভিশন (Vision)</h3>
+                    <p class="text-slate-400 leading-relaxed text-sm sm:text-base">
+                        সততা, পেশাদারিত্ব এবং আধুনিক ডিজিটাল নজরদারি প্রযুক্তির মাধ্যমে দেশের সবচেয়ে বিশ্বস্ত ও সেরা প্রাইভেট সিকিউরিটি ফোর্স হিসেবে নিজেদের প্রতিষ্ঠিত করা।
+                    </p>
+                </div>
+
+                <!-- Core Values -->
+                <div class="bg-navy-900 border border-slate-800 rounded-2xl p-7 card-hover">
+                    <div class="w-12 h-12 rounded-xl bg-red-500/10 border border-red-500/30 flex items-center justify-center text-red-400 text-xl mb-5">
+                        <i class="fa-solid fa-medal"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-3">শৃঙ্খলা ও প্রশিক্ষণ</h3>
+                    <p class="text-slate-400 leading-relaxed text-sm sm:text-base">
+                        অবসরপ্রাপ্ত সামরিক ও অভিজ্ঞ নিরাপত্তা কর্মকর্তাদের তত্ত্বাবধানে প্রতিটি সদস্যকে ফিজিক্যাল ফিটনেস, অ্যাক্সেস কন্ট্রোল, গেট পাস চেকিং ও জরুরি পরিস্থিতি মোকাবিলার প্রশিক্ষণ দেওয়া হয়।
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. SERVICES SECTION -->
+    <section id="services" class="py-20 bg-navy-900/50 border-b border-slate-800/80">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row md:items-end justify-between mb-14 gap-4">
+                <div>
+                    <span class="text-gold-400 font-eng font-bold tracking-widest text-xs uppercase">OUR SECURITY SOLUTIONS</span>
+                    <h2 class="text-3xl sm:text-4xl font-bold text-white mt-2">আমাদের বিশেষায়িত সেবাসমূহ</h2>
+                </div>
+                <p class="text-slate-400 max-w-md text-sm sm:text-base">
+                    আপনার প্রতিষ্ঠানের ধরন অনুযায়ী কাস্টমাইজড সিকিউরিটি প্ল্যান ও দক্ষ ফোর্স মোতায়েন করা হয়।
+                </p>
+            </div>
+
+            <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- Service 1 -->
+                <div class="bg-navy-900 border border-slate-800 rounded-2xl p-6 card-hover flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-5">
+                            <div class="w-12 h-12 rounded-xl bg-gold-500/15 text-gold-400 flex items-center justify-center text-2xl">
+                                <i class="fa-solid fa-industry"></i>
+                            </div>
+                            <span class="font-eng text-xs font-semibold text-slate-500">01 / INDUSTRIAL</span>
+                        </div>
+                        <h3 class="text-xl font-bold text-white mb-2">ইন্ডাস্ট্রিয়াল ও ফ্যাক্টরি সিকিউরিটি</h3>
+                        <p class="text-slate-400 text-sm leading-relaxed mb-4">
+                            গার্মেন্টস, ইপিজেড (EPZ), টেক্সটাইল ও উৎপাদনমুখী কারখানার গেট কন্ট্রোল, মালামাল লোড-আনলোড তদারকি এবং শ্রমিক শৃঙ্খলা রক্ষায় বিশেষায়িত নিরাপত্তা দল।
+                        </p>
+                    </div>
+                    <a href="#contact" onclick="selectService('ইন্ডাস্ট্রিয়াল ও ফ্যাক্টরি সিকিউরিটি')" class="inline-flex items-center gap-2 text-gold-400 hover:text-gold-300 text-sm font-semibold pt-3 border-t border-slate-800/80">
+                        <span>কোটেশন অনুরোধ করুন</span>
+                        <i class="fa-solid fa-arrow-right text-xs"></i>
+                    </a>
+                </div>
+
+                <!-- Service 2 -->
+                <div class="bg-navy-900 border border-slate-800 rounded-2xl p-6 card-hover flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-5">
+                            <div class="w-12 h-12 rounded-xl bg-gold-500/15 text-gold-400 flex items-center justify-center text-2xl">
+                                <i class="fa-solid fa-ship"></i>
+                            </div>
+                            <span class="font-eng text-xs font-semibold text-slate-500">02 / PORT & DEPOT</span>
+                        </div>
+                        <h3 class="text-xl font-bold text-white mb-2">কন্টেইনার ডিপো ও পোর্ট সিকিউরিটি</h3>
+                        <p class="text-slate-400 text-sm leading-relaxed mb-4">
+                            অফ-ডক কন্টেইনার ডিপো, ওয়্যারহাউস এবং বন্দর সংলগ্ন এলাকায় কন্টেইনার সিল চেকিং, কার্গো নিরাপত্তা এবং ২৪ ঘণ্টা টহল (Patrol) ব্যবস্থা।
+                        </p>
+                    </div>
+                    <a href="#contact" onclick="selectService('কন্টেইনার ডিপো ও পোর্ট সিকিউরিটি')" class="inline-flex items-center gap-2 text-gold-400 hover:text-gold-300 text-sm font-semibold pt-3 border-t border-slate-800/80">
+                        <span>কোটেশন অনুরোধ করুন</span>
+                        <i class="fa-solid fa-arrow-right text-xs"></i>
+                    </a>
+                </div>
+
+                <!-- Service 3 -->
+                <div class="bg-navy-900 border border-slate-800 rounded-2xl p-6 card-hover flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-5">
+                            <div class="w-12 h-12 rounded-xl bg-gold-500/15 text-gold-400 flex items-center justify-center text-2xl">
+                                <i class="fa-solid fa-building-columns"></i>
+                            </div>
+                            <span class="font-eng text-xs font-semibold text-slate-500">03 / CORPORATE</span>
+                        </div>
+                        <h3 class="text-xl font-bold text-white mb-2">কর্পোরেট ও ব্যাংক সিকিউরিটি</h3>
+                        <p class="text-slate-400 text-sm leading-relaxed mb-4">
+                            ব্যাংক, আর্থিক প্রতিষ্ঠান, কর্পোরেট হেডকোয়ার্টার ও শপিং মলের জন্য স্মার্ট, সুদর্শন ও ভদ্র আচরণসম্পন্ন ফ্রন্ট-ডেস্ক ও ভল্ট সিকিউরিটি গার্ড।
+                        </p>
+                    </div>
+                    <a href="#contact" onclick="selectService('কর্পোরেট ও ব্যাংক সিকিউরিটি')" class="inline-flex items-center gap-2 text-gold-400 hover:text-gold-300 text-sm font-semibold pt-3 border-t border-slate-800/80">
+                        <span>কোটেশন অনুরোধ করুন</span>
+                        <i class="fa-solid fa-arrow-right text-xs"></i>
+                    </a>
+                </div>
+
+                <!-- Service 4 -->
+                <div class="bg-navy-900 border border-slate-800 rounded-2xl p-6 card-hover flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-5">
+                            <div class="w-12 h-12 rounded-xl bg-gold-500/15 text-gold-400 flex items-center justify-center text-2xl">
+                                <i class="fa-solid fa-user-tie"></i>
+                            </div>
+                            <span class="font-eng text-xs font-semibold text-slate-500">04 / VIP ESCORT</span>
+                        </div>
+                        <h3 class="text-xl font-bold text-white mb-2">ভিআইপি প্রোটেকশন ও এসকর্ট</h3>
+                        <p class="text-slate-400 text-sm leading-relaxed mb-4">
+                            দেশি-বিদেশি বিনিয়োগকারী, শীর্ষ নির্বাহী ও গুরুত্বপূর্ণ ব্যক্তিদের নিরাপদ যাতায়াত ও ব্যক্তিগত সুরক্ষার জন্য প্রশিক্ষিত বডিগার্ড ও এসকর্ট টিম।
+                        </p>
+                    </div>
+                    <a href="#contact" onclick="selectService('ভিআইপি প্রোটেকশন ও এসকর্ট')" class="inline-flex items-center gap-2 text-gold-400 hover:text-gold-300 text-sm font-semibold pt-3 border-t border-slate-800/80">
+                        <span>কোটেশন অনুরোধ করুন</span>
+                        <i class="fa-solid fa-arrow-right text-xs"></i>
+                    </a>
+                </div>
+
+                <!-- Service 5 -->
+                <div class="bg-navy-900 border border-slate-800 rounded-2xl p-6 card-hover flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-5">
+                            <div class="w-12 h-12 rounded-xl bg-gold-500/15 text-gold-400 flex items-center justify-center text-2xl">
+                                <i class="fa-solid fa-calendar-check"></i>
+                            </div>
+                            <span class="font-eng text-xs font-semibold text-slate-500">05 / EVENT SECURITY</span>
+                        </div>
+                        <h3 class="text-xl font-bold text-white mb-2">ইভেন্ট ও স্পেশাল সিকিউরিটি</h3>
+                        <p class="text-slate-400 text-sm leading-relaxed mb-4">
+                            কর্পোরেট সম্মেলন, বাণিজ্য মেলা, কনসার্ট ও বিশেষ অনুষ্ঠানে ভিড় নিয়ন্ত্রণ (Crowd Control), প্রবেশপথ তল্লাশি ও শৃঙ্খলা বজায় রাখা।
+                        </p>
+                    </div>
+                    <a href="#contact" onclick="selectService('ইভেন্ট ও স্পেশাল সিকিউরিটি')" class="inline-flex items-center gap-2 text-gold-400 hover:text-gold-300 text-sm font-semibold pt-3 border-t border-slate-800/80">
+                        <span>কোটেশন অনুরোধ করুন</span>
+                        <i class="fa-solid fa-arrow-right text-xs"></i>
+                    </a>
+                </div>
+
+                <!-- Service 6 -->
+                <div class="bg-navy-900 border border-slate-800 rounded-2xl p-6 card-hover flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-5">
+                            <div class="w-12 h-12 rounded-xl bg-gold-500/15 text-gold-400 flex items-center justify-center text-2xl">
+                                <i class="fa-solid fa-video"></i>
+                            </div>
+                            <span class="font-eng text-xs font-semibold text-slate-500">06 / SURVEILLANCE</span>
+                        </div>
+                        <h3 class="text-xl font-bold text-white mb-2">সিসিটিভি ও ডিজিটাল মনিটরিং</h3>
+                        <p class="text-slate-400 text-sm leading-relaxed mb-4">
+                            সেন্ট্রাল কন্ট্রোল রুম থেকে রিয়েল-টাইম সিসিটিভি মনিটরিং, অ্যাক্সেস কন্ট্রোল সিস্টেম পরিচালনা এবং নাইট পেট্রোলিং রিপোর্টিং সেবা।
+                        </p>
+                    </div>
+                    <a href="#contact" onclick="selectService('সিসিটিভি ও ডিজিটাল মনিটরিং')" class="inline-flex items-center gap-2 text-gold-400 hover:text-gold-300 text-sm font-semibold pt-3 border-t border-slate-800/80">
+                        <span>কোটেশন অনুরোধ করুন</span>
+                        <i class="fa-solid fa-arrow-right text-xs"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. RECRUITMENT & CIRCULAR BOARD SECTION -->
+    <section id="recruitment" class="py-20 bg-navy-950 border-b border-slate-800/80 relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col lg:flex-row lg:items-center justify-between mb-12 gap-6">
+                <div>
+                    <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-bdred/15 border border-bdred/40 text-red-400 text-xs font-bold mb-2">
+                        <span class="w-2 h-2 rounded-full bg-red-500 animate-ping"></span>
+                        <span>সরাসরি নিয়োগ বিজ্ঞপ্তি চলছে</span>
+                    </div>
+                    <h2 class="text-3xl sm:text-4xl font-bold text-white">নিয়োগ বিজ্ঞপ্তি ও অনলাইন আবেদন</h2>
+                    <p class="text-slate-400 mt-2 text-base">
+                        দেশসেবা ও সুশৃঙ্খল ক্যারিয়ার গড়তে CN Bangladesh Force-এ যোগ দিন। কোনো প্রকার ঘুষ বা জামানত ছাড়াই সরাসরি নিয়োগ।
+                    </p>
+                </div>
+                <button onclick="openApplyModal('সিকিউরিটি গার্ড')" class="self-start lg:self-auto px-6 py-3.5 rounded-xl bg-gold-500 hover:bg-gold-400 text-navy-950 font-bold shadow-lg transition flex items-center gap-2">
+                    <i class="fa-solid fa-pen-to-square"></i>
+                    <span>এখনই ফরম পূরণ করুন</span>
+                </button>
+            </div>
+
+            <!-- Job Circular Cards -->
+            <div class="grid lg:grid-cols-3 gap-6">
+                <!-- Job 1: Security Guard -->
+                <div class="bg-navy-900 border border-slate-800 rounded-2xl p-6 flex flex-col justify-between">
+                    <div>
+                        <div class="flex justify-between items-start gap-2 mb-4">
+                            <div>
+                                <span class="text-xs font-semibold text-gold-400 bg-gold-500/10 px-2.5 py-1 rounded-md">পদ সংখ্যা: ৫০ জন</span>
+                                <h3 class="text-xl font-bold text-white mt-2">সিকিউরিটি গার্ড (পুরুষ/মহিলা)</h3>
+                            </div>
+                            <span class="text-xs text-slate-400 font-eng bg-navy-800 px-2.5 py-1 rounded">CODE: CNF-01</span>
+                        </div>
+
+                        <ul class="space-y-2.5 text-sm text-slate-300 my-5 border-y border-slate-800 py-4">
+                            <li class="flex justify-between">
+                                <span class="text-slate-400">শিক্ষাগত যোগ্যতা:</span>
+                                <span class="font-semibold text-white">অষ্টম শ্রেণি / এসএসসি</span>
+                            </li>
+                            <li class="flex justify-between">
+                                <span class="text-slate-400">উচ্চতা ও বয়স:</span>
+                                <span class="font-semibold text-white">৫ ফুট ৫ ইঞ্চি+ | ১৮–৪২ বছর</span>
+                            </li>
+                            <li class="flex justify-between">
+                                <span class="text-slate-400">বেতন (মাসিক):</span>
+                                <span class="font-semibold text-emerald-400">১৪,৫০০ – ১৮,০০০ টাকা</span>
+                            </li>
+                            <li class="flex justify-between">
+                                <span class="text-slate-400">কর্মস্থল:</span>
+                                <span class="font-semibold text-white">চট্টগ্রাম, ঢাকা ও গাজীপুর</span>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <button onclick="openApplyModal('সিকিউরিটি গার্ড (CNF-01)')" class="w-full py-3 rounded-xl bg-navy-800 hover:bg-gold-500 text-gold-400 hover:text-navy-950 border border-gold-500/40 font-bold transition">
+                        এই পদে আবেদন করুন
+                    </button>
+                </div>
+
+                <!-- Job 2: Supervisor -->
+                <div class="bg-navy-900 border-2 border-gold-500/50 rounded-2xl p-6 flex flex-col justify-between relative shadow-xl">
+                    <div class="absolute -top-3 right-5 bg-gold-500 text-navy-950 text-xs font-extrabold px-3 py-0.5 rounded-full">
+                        জরুরি নিয়োগ
+                    </div>
+                    <div>
+                        <div class="flex justify-between items-start gap-2 mb-4">
+                            <div>
+                                <span class="text-xs font-semibold text-gold-400 bg-gold-500/10 px-2.5 py-1 rounded-md">পদ সংখ্যা: ১৫ জন</span>
+                                <h3 class="text-xl font-bold text-white mt-2">সিকিউরিটি সুপারভাইজার</h3>
+                            </div>
+                            <span class="text-xs text-slate-400 font-eng bg-navy-800 px-2.5 py-1 rounded">CODE: CNF-02</span>
+                        </div>
+
+                        <ul class="space-y-2.5 text-sm text-slate-300 my-5 border-y border-slate-800 py-4">
+                            <li class="flex justify-between">
+                                <span class="text-slate-400">শিক্ষাগত যোগ্যতা:</span>
+                                <span class="font-semibold text-white">এইচএসসি / স্নাতক</span>
+                            </li>
+                            <li class="flex justify-between">
+                                <span class="text-slate-400">অভিজ্ঞতা:</span>
+                                <span class="font-semibold text-white">সংশ্লিষ্ট কাজে ২+ বছর</span>
+                            </li>
+                            <li class="flex justify-between">
+                                <span class="text-slate-400">বেতন (মাসিক):</span>
+                                <span class="font-semibold text-emerald-400">১৯,০০০ – ২৪,০০০ টাকা</span>
+                            </li>
+                            <li class="flex justify-between">
+                                <span class="text-slate-400">সুবিধাসমূহ:</span>
+                                <span class="font-semibold text-white">বাসস্থান + ২টি উৎসব বোনাস</span>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <button onclick="openApplyModal('সিকিউরিটি সুপারভাইজার (CNF-02)')" class="w-full py-3 rounded-xl bg-gold-500 hover:bg-gold-400 text-navy-950 font-bold transition">
+                        এই পদে আবেদন করুন
+                    </button>
+                </div>
+
+                <!-- Job 3: Patrol Officer / Ex-Forces -->
+                <div class="bg-navy-900 border border-slate-800 rounded-2xl p-6 flex flex-col justify-between">
+                    <div>
+                        <div class="flex justify-between items-start gap-2 mb-4">
+                            <div>
+                                <span class="text-xs font-semibold text-emerald-400 bg-emerald-500/10 px-2.5 py-1 rounded-md">অবসরপ্রাপ্ত বাহিনী অগ্রাধিকার</span>
+                                <h3 class="text-xl font-bold text-white mt-2">প্যাট্রোল ও অপারেশন অফিসার</h3>
+                            </div>
+                            <span class="text-xs text-slate-400 font-eng bg-navy-800 px-2.5 py-1 rounded">CODE: CNF-03</span>
+                        </div>
+
+                        <ul class="space-y-2.5 text-sm text-slate-300 my-5 border-y border-slate-800 py-4">
+                            <li class="flex justify-between">
+                                <span class="text-slate-400">যোগ্যতা:</span>
+                                <span class="font-semibold text-white">স্নাতক / অবসরপ্রাপ্ত সেনা-নৌ</span>
+                            </li>
+                            <li class="flex justify-between">
+                                <span class="text-slate-400">অতিরিক্ত দক্ষতা:</span>
+                                <span class="font-semibold text-white">মোটরসাইকেল চালনায় দক্ষ</span>
+                            </li>
+                            <li class="flex justify-between">
+                                <span class="text-slate-400">বেতন (মাসিক):</span>
+                                <span class="font-semibold text-emerald-400">২৫,০০০ – ৩২,০০০ টাকা</span>
+                            </li>
+                            <li class="flex justify-between">
+                                <span class="text-slate-400">কর্মস্থল:</span>
+                                <span class="font-semibold text-white">চট্টগ্রাম পোর্ট ও ইপিজেড জোন</span>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <button onclick="openApplyModal('প্যাট্রোল ও অপারেশন অফিসার (CNF-03)')" class="w-full py-3 rounded-xl bg-navy-800 hover:bg-gold-500 text-gold-400 hover:text-navy-950 border border-gold-500/40 font-bold transition">
+                        এই পদে আবেদন করুন
+                    </button>
+                </div>
+            </div>
+
+            <!-- Facilities Banner -->
+            <div class="mt-10 bg-navy-900/90 border border-slate-800 rounded-2xl p-6 grid sm:grid-cols-2 lg:grid-cols-4 gap-4 text-sm">
+                <div class="flex items-center gap-3">
+                    <i class="fa-solid fa-bed text-gold-400 text-lg"></i>
+                    <span class="text-slate-200">ফ্রি ব্যারাক ও আবাসন সুবিধা</span>
+                </div>
+                <div class="flex items-center gap-3">
+                    <i class="fa-solid fa-shirt text-gold-400 text-lg"></i>
+                    <span class="text-slate-200">সম্পূর্ণ ফ্রি ইউনিফর্ম ও বুট</span>
+                </div>
+                <div class="flex items-center gap-3">
+                    <i class="fa-solid fa-calendar-day text-gold-400 text-lg"></i>
+                    <span class="text-slate-200">প্রতি মাসের ৭ তারিখের মধ্যে বেতন</span>
+                </div>
+                <div class="flex items-center gap-3">
+                    <i class="fa-solid fa-kit-medical text-gold-400 text-lg"></i>
+                    <span class="text-slate-200">চিকিৎসা ভাতা ও ওভারটাইম সুবিধা</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. UNIFORM & TACTICAL STANDARDS SECTION -->
+    <section id="standards" class="py-20 bg-navy-900/40 border-b border-slate-800/80">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-14">
+                <span class="text-gold-400 font-eng font-bold tracking-widest text-xs uppercase">UNIFORM & DISCIPLINE</span>
+                <h2 class="text-3xl sm:text-4xl font-bold text-white mt-2">ইউনিফর্ম, সরঞ্জাম ও মাঠ পর্যায়ের শৃঙ্খলা</h2>
+                <p class="text-slate-400 mt-3">
+                    একজন সিকিউরিটি গার্ডের পোশাক ও সরঞ্জাম প্রতিষ্ঠানের প্রথম ভাবমূর্তি তৈরি করে। আমাদের প্রতিটি সদস্য আধুনিক ট্যাকটিক্যাল গিয়ারে সজ্জিত।
+                </p>
+            </div>
+
+            <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                <div class="bg-navy-900 border border-slate-800 rounded-2xl p-6 text-center card-hover">
+                    <div class="w-16 h-16 mx-auto rounded-2xl bg-navy-800 border border-gold-500/30 flex items-center justify-center text-gold-400 text-2xl mb-4">
+                        <i class="fa-solid fa-user-astronaut"></i>
+                    </div>
+                    <h4 class="font-bold text-white text-lg">অফিসিয়াল ট্যাকটিক্যাল ইউনিফর্ম</h4>
+                    <p class="text-slate-400 text-sm mt-2">নেভি ব্লু ও খাকি ট্যাকটিক্যাল ইউনিফর্ম, শোল্ডার ব্যাজ, ল্যানইয়ার্ড ও আইডি কার্ড।</p>
+                </div>
+
+                <div class="bg-navy-900 border border-slate-800 rounded-2xl p-6 text-center card-hover">
+                    <div class="w-16 h-16 mx-auto rounded-2xl bg-navy-800 border border-gold-500/30 flex items-center justify-center text-gold-400 text-2xl mb-4">
+                        <i class="fa-solid fa-walkie-talkie"></i>
+                    </div>
+                    <h4 class="font-bold text-white text-lg">ওয়াকিটকি ও কমিউনিকেশন</h4>
+                    <p class="text-slate-400 text-sm mt-2">বড় প্রজেক্ট ও ডিপোতে তাৎক্ষণিক যোগাযোগের জন্য হাই-ফ্রিকোয়েন্সি ওয়্যারলেস সেট।</p>
+                </div>
+
+                <div class="bg-navy-900 border border-slate-800 rounded-2xl p-6 text-center card-hover">
+                    <div class="w-16 h-16 mx-auto rounded-2xl bg-navy-800 border border-gold-500/30 flex items-center justify-center text-gold-400 text-2xl mb-4">
+                        <i class="fa-solid fa-magnifying-glass"></i>
+                    </div>
+                    <h4 class="font-bold text-white text-lg">মেটাল ডিটেক্টর ও মিরর</h4>
+                    <p class="text-slate-400 text-sm mt-2">যানবাহন ও প্রবেশপথে নিরাপত্তার জন্য হ্যান্ড-হেল্ড মেটাল ডিটেক্টর ও আন্ডার-ভেহিকল মিরর।</p>
+                </div>
+
+                <div class="bg-navy-900 border border-slate-800 rounded-2xl p-6 text-center card-hover">
+                    <div class="w-16 h-16 mx-auto rounded-2xl bg-navy-800 border border-gold-500/30 flex items-center justify-center text-gold-400 text-2xl mb-4">
+                        <i class="fa-solid fa-clipboard-check"></i>
+                    </div>
+                    <h4 class="font-bold text-white text-lg">ডিজিটাল লগবুক ও অডিট</h4>
+                    <p class="text-slate-400 text-sm mt-2">প্রতিদিনের ভিজিটর এন্ট্রি, নাইট চেকিং ও সারপ্রাইজ ভিজিট রিপোর্টিং সিস্টেম।</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. CONTACT & SERVICE QUOTATION SECTION -->
+    <section id="contact" class="py-20 bg-navy-950">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-12 gap-10">
+                <!-- Left Contact Info -->
+                <div class="lg:col-span-5 space-y-6">
+                    <div>
+                        <span class="text-gold-400 font-eng font-bold tracking-widest text-xs uppercase">CONTACT & DISPATCH</span>
+                        <h2 class="text-3xl sm:text-4xl font-bold text-white mt-2">যোগাযোগ ও সার্ভিস কোটেশন</h2>
+                        <p class="text-slate-400 mt-3 text-base">
+                            আপনার কারখানা, অফিস, ডিপো বা বাসাবাড়ির নিরাপত্তার জন্য আজই আমাদের সাথে যোগাযোগ করুন। আমাদের প্রতিনিধি সরাসরি পরিদর্শন করে সেরা প্রস্তাবনা দেবেন।
+                        </p>
+                    </div>
+
+                    <div class="space-y-4">
+                        <div class="flex items-start gap-4 p-4 rounded-xl bg-navy-900 border border-slate-800">
+                            <div class="w-10 h-10 rounded-lg bg-gold-500/15 text-gold-400 flex items-center justify-center shrink-0 mt-0.5">
+                                <i class="fa-solid fa-building"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-white">প্রধান কার্যালয় (চট্টগ্রাম)</h4>
+                                <p class="text-sm text-slate-400 mt-1">আগ্রাবাদ বাণিজ্যিক এলাকা / বন্দর সংলগ্ন জোন, চট্টগ্রাম, বাংলাদেশ।</p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start gap-4 p-4 rounded-xl bg-navy-900 border border-slate-800">
+                            <div class="w-10 h-10 rounded-lg bg-gold-500/15 text-gold-400 flex items-center justify-center shrink-0 mt-0.5">
+                                <i class="fa-solid fa-phone-volume"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-white">হটলাইন ও নিয়োগ সেল</h4>
+                                <p class="text-sm text-slate-300 font-eng mt-1">+880 1700-000000 (২৪/৭ কন্ট্রোল রুম)</p>
+                                <p class="text-sm text-slate-400 font-eng">+880 1800-000000 (অপারেশন ও নিয়োগ)</p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start gap-4 p-4 rounded-xl bg-navy-900 border border-slate-800">
+                            <div class="w-10 h-10 rounded-lg bg-gold-500/15 text-gold-400 flex items-center justify-center shrink-0 mt-0.5">
+                                <i class="fa-solid fa-envelope"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-white">অফিসিয়াল ইমেইল</h4>
+                                <p class="text-sm text-slate-300 font-eng mt-1">info@cnbangladeshforce.com</p>
+                                <p class="text-sm text-slate-400 font-eng">hr@cnbangladeshforce.com</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Inquiry / Quotation Form -->
+                <div class="lg:col-span-7">
+                    <div class="bg-navy-900 border border-slate-800 rounded-2xl p-6 sm:p-8 shadow-xl">
+                        <h3 class="text-2xl font-bold text-white mb-2">সিকিউরিটি সার্ভিস কোটেশন ফরম</h3>
+                        <p class="text-sm text-slate-400 mb-6">নিচের তথ্যগুলো পূরণ করুন, আমাদের অপারেশন টিম দ্রুত আপনার সাথে যোগাযোগ করবে।</p>
+
+                        <form id="quote-form" class="space-y-4">
+                            <div class="grid sm:grid-cols-2 gap-4">
+                                <div>
+                                    <label class="block text-sm font-medium text-slate-300 mb-1.5">আপনার নাম *</label>
+                                    <input type="text" id="q-name" required placeholder="যেমন: মো. কামরুল হাসান" class="w-full px-4 py-3 rounded-xl bg-navy-950 border border-slate-700 text-white focus:outline-none focus:border-gold-500">
+                                </div>
+                                <div>
+                                    <label class="block text-sm font-medium text-slate-300 mb-1.5">প্রতিষ্ঠানের নাম *</label>
+                                    <input type="text" id="q-company" required placeholder="যেমন: আলফা টেক্সটাইল লিঃ" class="w-full px-4 py-3 rounded-xl bg-navy-950 border border-slate-700 text-white focus:outline-none focus:border-gold-500">
+                                </div>
+                            </div>
+
+                            <div class="grid sm:grid-cols-2 gap-4">
+                                <div>
+                                    <label class="block text-sm font-medium text-slate-300 mb-1.5">মোবাইল নম্বর *</label>
+                                    <input type="tel" id="q-phone" required placeholder="017XXXXXXXX" class="w-full px-4 py-3 rounded-xl bg-navy-950 border border-slate-700 text-white font-eng focus:outline-none focus:border-gold-500">
+                                </div>
+                                <div>
+                                    <label class="block text-sm font-medium text-slate-300 mb-1.5">সেবার ধরন নির্বাচন করুন *</label>
+                                    <select id="q-service" class="w-full px-4 py-3 rounded-xl bg-navy-950 border border-slate-700 text-white focus:outline-none focus:border-gold-500">
+                                        <option value="ইন্ডাস্ট্রিয়াল ও ফ্যাক্টরি সিকিউরিটি">ইন্ডাস্ট্রিয়াল ও ফ্যাক্টরি সিকিউরিটি</option>
+                                        <option value="কন্টেইনার ডিপো ও পোর্ট সিকিউরিটি">কন্টেইনার ডিপো ও পোর্ট সিকিউরিটি</option>
+                                        <option value="কর্পোরেট ও ব্যাংক সিকিউরিটি">কর্পোরেট ও ব্যাংক সিকিউরিটি</option>
+                                        <option value="ভিআইপি প্রোটেকশন ও এসকর্ট">ভিআইপি প্রোটেকশন ও এসকর্ট</option>
+                                        <option value="ইভেন্ট ও স্পেশাল সিকিউরিটি">ইভেন্ট ও স্পেশাল সিকিউরিটি</option>
+                                        <option value="সিসিটিভি ও ডিজিটাল মনিটরিং">সিসিটিভি ও ডিজিটাল মনিটরিং</option>
+                                    </select>
+                                </div>
+                            </div>
+
+                            <div class="grid sm:grid-cols-2 gap-4">
+                                <div>
+                                    <label class="block text-sm font-medium text-slate-300 mb-1.5">প্রয়োজনীয় গার্ড সংখ্যা (আনুমানিক)</label>
+                                    <input type="number" id="q-guards" min="1" placeholder="যেমন: ১০" class="w-full px-4 py-3 rounded-xl bg-navy-950 border border-slate-700 text-white font-eng focus:outline-none focus:border-gold-500">
+                                </div>
+                                <div>
+                                    <label class="block text-sm font-medium text-slate-300 mb-1.5">প্রজেক্ট লোকেশন</label>
+                                    <input type="text" id="q-location" placeholder="যেমন: সিইপিজেড, চট্টগ্রাম" class="w-full px-4 py-3 rounded-xl bg-navy-950 border border-slate-700 text-white focus:outline-none focus:border-gold-500">
+                                </div>
+                            </div>
+
+                            <div>
+                                <label class="block text-sm font-medium text-slate-300 mb-1.5">বিস্তারিত বার্তা</label>
+                                <textarea id="q-message" rows="3" placeholder="আপনার নিরাপত্তার চাহিদা সম্পর্কে সংক্ষেপে লিখুন..." class="w-full px-4 py-3 rounded-xl bg-navy-950 border border-slate-700 text-white focus:outline-none focus:border-gold-500"></textarea>
+                            </div>
+
+                            <button type="submit" class="w-full py-3.5 px-6 rounded-xl bg-gradient-to-r from-gold-500 to-gold-600 hover:from-gold-400 hover:to-gold-500 text-navy-950 font-bold text-base shadow-lg transition flex items-center justify-center gap-2">
+                                <i class="fa-solid fa-paper-plane"></i>
+                                <span>কোটেশন অনুরোধ পাঠান</span>
+                            </button>
+                        </form>
+
+                        <!-- Confirmation Feedback Box -->
+                        <div id="quote-feedback" class="hidden mt-5 p-4 rounded-xl bg-emerald-500/15 border border-emerald-500/40 text-emerald-300 text-sm">
+                            <div class="flex items-start gap-3">
+                                <i class="fa-solid fa-circle-check text-xl text-emerald-400 mt-0.5"></i>
+                                <div>
+                                    <h4 class="font-bold text-white text-base">আপনার অনুরোধ সফলভাবে গৃহীত হয়েছে!</h4>
+                                    <p id="quote-feedback-text" class="mt-1"></p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-navy-950 border-t border-slate-800 pt-14 pb-8">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-4 gap-8 pb-10 border-b border-slate-800/80">
+                <div class="md:col-span-2 space-y-4">
+                    <div class="flex items-center gap-3">
+                        <div class="w-10 h-10 rounded-lg bg-navy-900 border border-gold-500/50 flex items-center justify-center font-eng font-extrabold text-gold-400">
+                            CN
+                        </div>
+                        <div>
+                            <span class="font-eng font-extrabold text-lg text-white">CN BANGLADESH FORCE</span>
+                            <span class="block text-xs text-slate-400">সিএন বাংলাদেশ ফোর্স</span>
+                        </div>
+                    </div>
+                    <p class="text-slate-400 text-sm max-w-md leading-relaxed">
+                        নিরাপত্তা, শৃঙ্খলা ও আস্থার অঙ্গীকার নিয়ে CN Bangladesh Force সমগ্র বাংলাদেশে ইন্ডাস্ট্রিয়াল, পোর্ট, কর্পোরেট এবং ভিআইপি নিরাপত্তা সেবা প্রদান করে আসছে।
+                    </p>
+                    <div class="flex items-center gap-3 pt-1">
+                        <a href="#" aria-label="Facebook" class="w-9 h-9 rounded-lg bg-navy-900 border border-slate-800 hover:border-gold-500 flex items-center justify-center text-slate-300 hover:text-gold-400 transition">
+                            <i class="fa-brands fa-facebook-f"></i>
+                        </a>
+                        <a href="#" aria-label="LinkedIn" class="w-9 h-9 rounded-lg bg-navy-900 border border-slate-800 hover:border-gold-500 flex items-center justify-center text-slate-300 hover:text-gold-400 transition">
+                            <i class="fa-brands fa-linkedin-in"></i>
+                        </a>
+                        <a href="#" aria-label="WhatsApp" class="w-9 h-9 rounded-lg bg-navy-900 border border-slate-800 hover:border-gold-500 flex items-center justify-center text-slate-300 hover:text-gold-400 transition">
+                            <i class="fa-brands fa-whatsapp"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <div>
+                    <h4 class="font-bold text-white mb-4">দ্রুত লিংক</h4>
+                    <ul class="space-y-2.5 text-sm text-slate-400">
+                        <li><a href="#home" class="hover:text-gold-400 transition">হোম পেজ</a></li>
+                        <li><a href="#about" class="hover:text-gold-400 transition">আমাদের সম্পর্কে</a></li>
+                        <li><a href="#services" class="hover:text-gold-400 transition">সিকিউরিটি সেবাসমূহ</a></li>
+                        <li><a href="#recruitment" class="hover:text-gold-400 transition">নিয়োগ বিজ্ঞপ্তি</a></li>
+                        <li><a href="#contact" class="hover:text-gold-400 transition">যোগাযোগ</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="font-bold text-white mb-4">প্রধান সেবাসমূহ</h4>
+                    <ul class="space-y-2.5 text-sm text-slate-400">
+                        <li>ইন্ডাস্ট্রিয়াল সিকিউরিটি</li>
+                        <li>কন্টেইনার ডিপো ও পোর্ট গার্ড</li>
+                        <li>ব্যাংক ও কর্পোরেট নিরাপত্তা</li>
+                        <li>ভিআইপি বডিগার্ড ও এসকর্ট</li>
+                        <li>২৪/৭ সিসিটিভি মনিটরিং</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="pt-6 flex flex-col sm:flex-row justify-between items-center gap-4 text-xs text-slate-500">
+                <p>&copy; <span id="year"></span> <span class="text-slate-300 font-semibold">CN Bangladesh Force</span>. সর্বস্বত্ব সংরক্ষিত।</p>
+                <p class="font-eng">Hosted with GitHub Pages | Security & Discipline</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ONLINE RECRUITMENT APPLICATION MODAL & PRINTABLE SLIP -->
+    <div id="apply-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/80 backdrop-blur-sm p-4 overflow-y-auto">
+        <div class="bg-navy-900 border border-slate-700 rounded-2xl max-w-xl w-full p-6 sm:p-8 relative my-8 shadow-2xl">
+            <button onclick="closeApplyModal()" aria-label="বন্ধ করুন" class="no-print absolute top-4 right-4 w-9 h-9 rounded-lg bg-navy-800 hover:bg-red-500/20 text-slate-300 hover:text-red-400 flex items-center justify-center transition">
+                <i class="fa-solid fa-xmark text-lg"></i>
+            </button>
+
+            <!-- Application Form View -->
+            <div id="modal-form-container">
+                <div class="flex items-center gap-3 mb-5 pb-4 border-b border-slate-800">
+                    <div class="w-10 h-10 rounded-xl bg-gold-500/15 text-gold-400 flex items-center justify-center text-lg">
+                        <i class="fa-solid fa-id-card-clip"></i>
+                    </div>
+                    <div>
+                        <h3 class="text-xl font-bold text-white">অনলাইন চাকরির আবেদন ফরম</h3>
+                        <p class="text-xs text-slate-400">CN Bangladesh Force — নিয়োগ শাখা</p>
+                    </div>
+                </div>
+
+                <form id="recruitment-form" class="space-y-4">
+                    <div>
+                        <label class="block text-sm font-medium text-slate-300 mb-1">আবেদনকৃত পদ *</label>
+                        <select id="app-position" class="w-full px-4 py-2.5 rounded-xl bg-navy-950 border border-slate-700 text-gold-400 font-semibold focus:outline-none focus:border-gold-500">
+                            <option value="সিকিউরিটি গার্ড (CNF-01)">সিকিউরিটি গার্ড (CNF-01)</option>
+                            <option value="সিকিউরিটি সুপারভাইজার (CNF-02)">সিকিউরিটি সুপারভাইজার (CNF-02)</option>
+                            <option value="প্যাট্রোল ও অপারেশন অফিসার (CNF-03)">প্যাট্রোল ও অপারেশন অফিসার (CNF-03)</option>
+                        </select>
+                    </div>
+
+                    <div class="grid sm:grid-cols-2 gap-4">
+                        <div>
+                            <label class="block text-sm font-medium text-slate-300 mb-1">প্রার্থীর পূর্ণ নাম *</label>
+                            <input type="text" id="app-name" required placeholder="এনআইডি অনুযায়ী নাম" class="w-full px-4 py-2.5 rounded-xl bg-navy-950 border border-slate-700 text-white focus:outline-none focus:border-gold-500">
+                        </div>
+                        <div>
+                            <label class="block text-sm font-medium text-slate-300 mb-1">পিতার নাম *</label>
+                            <input type="text" id="app-father" required placeholder="পিতার নাম লিখুন" class="w-full px-4 py-2.5 rounded-xl bg-navy-950 border border-slate-700 text-white focus:outline-none focus:border-gold-500">
+                        </div>
+                    </div>
+
+                    <div class="grid sm:grid-cols-2 gap-4">
+                        <div>
+                            <label class="block text-sm font-medium text-slate-300 mb-1">মোবাইল নম্বর *</label>
+                            <input type="tel" id="app-phone" required placeholder="01XXXXXXXXX" class="w-full px-4 py-2.5 rounded-xl bg-navy-950 border border-slate-700 text-white font-eng focus:outline-none focus:border-gold-500">
+                        </div>
+                        <div>
+                            <label class="block text-sm font-medium text-slate-300 mb-1">জাতীয় পরিচয়পত্র (NID) নম্বর *</label>
+                            <input type="text" id="app-nid" required placeholder="NID নম্বর লিখুন" class="w-full px-4 py-2.5 rounded-xl bg-navy-950 border border-slate-700 text-white font-eng focus:outline-none focus:border-gold-500">
+                        </div>
+                    </div>
+
+                    <div class="grid grid-cols-3 gap-3">
+                        <div>
+                            <label class="block text-sm font-medium text-slate-300 mb-1">শিক্ষাগত যোগ্যতা *</label>
+                            <select id="app-edu" class="w-full px-3 py-2.5 rounded-xl bg-navy-950 border border-slate-700 text-white text-sm focus:outline-none focus:border-gold-500">
+                                <option value="অষ্টম শ্রেণি">অষ্টম শ্রেণি</option>
+                                <option value="এসএসসি (SSC)">এসএসসি (SSC)</option>
+                                <option value="এইচএসসি (HSC)">এইচএসসি (HSC)</option>
+                                <option value="স্নাতক / ডিগ্রি">স্নাতক / ডিগ্রি</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label class="block text-sm font-medium text-slate-300 mb-1">উচ্চতা *</label>
+                            <input type="text" id="app-height" required placeholder="যেমন: ৫'৬''" class="w-full px-3 py-2.5 rounded-xl bg-navy-950 border border-slate-700 text-white text-sm focus:outline-none focus:border-gold-500">
+                        </div>
+                        <div>
+                            <label class="block text-sm font-medium text-slate-300 mb-1">বয়স (বছর) *</label>
+                            <input type="number" id="app-age" min="18" max="55" required placeholder="২৫" class="w-full px-3 py-2.5 rounded-xl bg-navy-950 border border-slate-700 text-white text-sm font-eng focus:outline-none focus:border-gold-500">
+                        </div>
+                    </div>
+
+                    <div>
+                        <label class="block text-sm font-medium text-slate-300 mb-1">স্থায়ী জেলা ও ঠিকানা *</label>
+                        <input type="text" id="app-address" required placeholder="গ্রাম/থানা, জেলার নাম লিখুন" class="w-full px-4 py-2.5 rounded-xl bg-navy-950 border border-slate-700 text-white focus:outline-none focus:border-gold-500">
+                    </div>
+
+                    <button type="submit" class="w-full py-3.5 rounded-xl bg-gradient-to-r from-gold-500 to-gold-600 hover:from-gold-400 hover:to-gold-500 text-navy-950 font-bold text-base shadow-lg transition">
+                        আবেদন জমা দিন ও স্লিপ সংগ্রহ করুন
+                    </button>
+                </form>
+            </div>
+
+            <!-- Instant Printable Application Slip View -->
+            <div id="printable-slip" class="hidden bg-white text-slate-900 rounded-xl p-6 border-2 border-slate-300">
+                <div class="text-center border-b-2 border-slate-800 pb-4 mb-4">
+                    <h3 class="font-eng font-extrabold text-xl tracking-wide text-slate-900">CN BANGLADESH FORCE</h3>
+                    <p class="text-sm font-bold text-slate-700">সিএন বাংলাদেশ ফোর্স — প্রাথমিক নিয়োগ আবেদন স্লিপ</p>
+                    <span class="inline-block mt-1 px-3 py-0.5 bg-slate-900 text-white text-xs font-eng rounded">
+                        TRACKING ID: <span id="slip-id">CNF-2026-0000</span>
+                    </span>
+                </div>
+
+                <div class="space-y-2.5 text-sm">
+                    <div class="flex justify-between border-b border-slate-200 pb-1.5">
+                        <span class="text-slate-600">আবেদনকৃত পদ:</span>
+                        <span id="slip-pos" class="font-bold text-slate-900"></span>
+                    </div>
+                    <div class="flex justify-between border-b border-slate-200 pb-1.5">
+                        <span class="text-slate-600">প্রার্থীর নাম:</span>
+                        <span id="slip-name" class="font-bold text-slate-900"></span>
+                    </div>
+                    <div class="flex justify-between border-b border-slate-200 pb-1.5">
+                        <span class="text-slate-600">পিতার নাম:</span>
+                        <span id="slip-father" class="font-semibold text-slate-800"></span>
+                    </div>
+                    <div class="flex justify-between border-b border-slate-200 pb-1.5">
+                        <span class="text-slate-600">মোবাইল নম্বর:</span>
+                        <span id="slip-phone" class="font-eng font-bold text-slate-900"></span>
+                    </div>
+                    <div class="flex justify-between border-b border-slate-200 pb-1.5">
+                        <span class="text-slate-600">এনআইডি (NID):</span>
+                        <span id="slip-nid" class="font-eng font-semibold text-slate-800"></span>
+                    </div>
+                    <div class="flex justify-between border-b border-slate-200 pb-1.5">
+                        <span class="text-slate-600">যোগ্যতা, উচ্চতা ও বয়স:</span>
+                        <span id="slip-details" class="font-semibold text-slate-800"></span>
+                    </div>
+                    <div class="flex justify-between border-b border-slate-200 pb-1.5">
+                        <span class="text-slate-600">ঠিকানা:</span>
+                        <span id="slip-address" class="font-semibold text-slate-800"></span>
+                    </div>
+                    <div class="flex justify-between">
+                        <span class="text-slate-600">আবেদনের তারিখ:</span>
+                        <span id="slip-date" class="font-eng text-slate-700"></span>
+                    </div>
+                </div>
+
+                <div class="mt-4 p-3 bg-amber-50 border border-amber-300 rounded-lg text-xs text-slate-700">
+                    <strong>নির্দেশনা:</strong> সাক্ষাৎকারের দিন এই স্লিপের প্রিন্ট কপি (অথবা ট্র্যাকিং আইডি), মূল এনআইডি কার্ড, শিক্ষাগত সনদ ও ২ কপি পাসপোর্ট সাইজের ছবিসহ অফিসে উপস্থিত হতে হবে।
+                </div>
+
+                <div class="no-print mt-5 flex flex-wrap gap-3">
+                    <button onclick="window.print()" class="flex-1 py-2.5 px-4 bg-slate-900 hover:bg-slate-800 text-white font-bold rounded-lg text-sm flex items-center justify-center gap-2">
+                        <i class="fa-solid fa-print"></i> প্রিন্ট / PDF সেভ করুন
+                    </button>
+                    <button onclick="resetApplyModal()" class="py-2.5 px-4 bg-slate-200 hover:bg-slate-300 text-slate-800 font-semibold rounded-lg text-sm">
+                        নতুন আবেদন
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- JavaScript Logic -->
+    <script>
+        // Set Current Year in Footer
+        document.getElementById('year').textContent = new Date().getFullYear();
+
+        // Mobile Menu Toggle
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        mobileMenuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Close mobile menu when clicking a link
+        document.querySelectorAll('.mobile-link').forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+            });
+        });
+
+        // Animated Counters on Load
+        document.addEventListener('DOMContentLoaded', () => {
+            const counters = document.querySelectorAll('.counter');
+            counters.forEach(counter => {
+                const target = +counter.getAttribute('data-target');
+                const duration = 1600;
+                const step = Math.ceil(target / (duration / 25));
+                let current = 0;
+
+                const updateCounter = () => {
+                    current += step;
+                    if (current < target) {
+                        counter.textContent = current;
+                        setTimeout(updateCounter, 25);
+                    } else {
+                        counter.textContent = target;
+                    }
+                };
+                updateCounter();
+            });
+        });
+
+        // Pre-select service in Quotation Form
+        function selectService(serviceName) {
+            const selectEl = document.getElementById('q-service');
+            if (selectEl) {
+                selectEl.value = serviceName;
+            }
+        }
+
+        // Quotation Form Submission Handler
+        document.getElementById('quote-form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            const name = document.getElementById('q-name').value.trim();
+            const company = document.getElementById('q-company').value.trim();
+            const service = document.getElementById('q-service').value;
+            const phone = document.getElementById('q-phone').value.trim();
+
+            const feedbackBox = document.getElementById('quote-feedback');
+            const feedbackText = document.getElementById('quote-feedback-text');
+
+            feedbackText.innerHTML = `ধন্যবাদ <strong>${name}</strong> (${company})। <strong>"${service}"</strong> সেবার জন্য আপনার কোটেশন অনুরোধটি নথিভুক্ত হয়েছে। আমাদের অপারেশন টিম শীঘ্রই <strong>${phone}</strong> নম্বরে যোগাযোগ করবে।`;
+            feedbackBox.classList.remove('hidden');
+            this.reset();
+        });
+
+        // Recruitment Modal Controls
+        const applyModal = document.getElementById('apply-modal');
+        const formContainer = document.getElementById('modal-form-container');
+        const slipContainer = document.getElementById('printable-slip');
+
+        function openApplyModal(positionText) {
+            mobileMenu.classList.add('hidden');
+            resetApplyModal();
+            const posSelect = document.getElementById('app-position');
+            for (let i = 0; i < posSelect.options.length; i++) {
+                if (posSelect.options[i].value.includes(positionText)) {
+                    posSelect.selectedIndex = i;
+                    break;
+                }
+            }
+            applyModal.classList.remove('hidden');
+            applyModal.classList.add('flex');
+        }
+
+        function closeApplyModal() {
+            applyModal.classList.add('hidden');
+            applyModal.classList.remove('flex');
+        }
+
+        function resetApplyModal() {
+            document.getElementById('recruitment-form').reset();
+            formContainer.classList.remove('hidden');
+            slipContainer.classList.add('hidden');
+        }
+
+        // Handle Recruitment Form Submission & Generate Application Slip
+        document.getElementById('recruitment-form').addEventListener('submit', function(e) {
+            e.preventDefault();
+
+            const pos = document.getElementById('app-position').value;
+            const name = document.getElementById('app-name').value.trim();
+            const father = document.getElementById('app-father').value.trim();
+            const phone = document.getElementById('app-phone').value.trim();
+            const nid = document.getElementById('app-nid').value.trim();
+            const edu = document.getElementById('app-edu').value;
+            const height = document.getElementById('app-height').value.trim();
+            const age = document.getElementById('app-age').value.trim();
+            const address = document.getElementById('app-address').value.trim();
+
+            const randomId = 'CNF-' + new Date().getFullYear() + '-' + Math.floor(1000 + Math.random() * 9000);
+            const today = new Date().toLocaleDateString('en-GB');
+
+            document.getElementById('slip-id').textContent = randomId;
+            document.getElementById('slip-pos').textContent = pos;
+            document.getElementById('slip-name').textContent = name;
+            document.getElementById('slip-father').textContent = father;
+            document.getElementById('slip-phone').textContent = phone;
+            document.getElementById('slip-nid').textContent = nid;
+            document.getElementById('slip-details').textContent = `${edu} | উচ্চতা: ${height} | বয়স: ${age} বছর`;
+            document.getElementById('slip-address').textContent = address;
+            document.getElementById('slip-date').textContent = today;
+
+            formContainer.classList.add('hidden');
+            slipContainer.classList.remove('hidden');
+        });
+    </script>
+</body>
+</html>
